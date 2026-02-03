@@ -2,7 +2,6 @@
 
 <img src="https://raw.githubusercontent.com/rafael76-lab/rafael76-lab/main/Banner.png" width="800"/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafael-garcia-del-valle-torres)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=github&logoColor=white)](https://rafael76-lab.github.io/RafaelTorres.github.io/)
 ![Profile Views](https://komarev.com/ghpvc/?username=rafael76-lab&color=blueviolet&style=flat)
 
