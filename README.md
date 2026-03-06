@@ -22,21 +22,52 @@ Data Engineer / Data Scientist with a strong background in **finance, data scien
 
 ## 🛠️ Tech Stack
 
-### 💻 Languages & Data
-[![Languages & Data](https://skillicons.dev/icons?i=py,postgres,mysql,mongodb)](https://skillicons.dev)  
-Python (pandas, NumPy, scikit-learn), SQL (PostgreSQL, MySQL, MongoDB)
+### 💻 Programming & Data Analysis
+[![Programming](https://skillicons.dev/icons?i=py)](https://skillicons.dev)
 
-### 🤖 Machine Learning & Analytics
-[![ML & Analytics](https://skillicons.dev/icons?i=python)](https://skillicons.dev)  
-Predictive modeling, statistical analysis, time series, financial analysis
+Python  
+Libraries: pandas, NumPy, scikit-learn, TensorFlow, Keras  
 
-### ⚙️ Data Engineering & Tools
-[![Data Engineering](https://skillicons.dev/icons?i=git,github,docker)](https://skillicons.dev)  
-Git, GitHub, Docker, REST APIs
+Data cleaning • Exploratory Data Analysis (EDA) • Feature engineering • Data processing
 
-### 📊 Data Apps & Cloud
-[![Data Apps & Cloud](https://skillicons.dev/icons?i=streamlit,aws,gcp)](https://skillicons.dev)  
-Streamlit, Plotly, Render, AWS, GCP
+---
+
+### 🗄️ Databases & Querying
+[![Databases](https://skillicons.dev/icons?i=mysql)](https://skillicons.dev)
+
+SQL (data querying, joins, aggregations, relational data analysis)
+
+---
+
+### 🤖 Machine Learning & Statistics
+
+Predictive modeling  
+Regression • Classification • Clustering  
+
+Neural Networks • NLP • Computer Vision  
+
+Time Series Analysis • Financial Data Analysis
+
+---
+
+### ⚙️ Data Engineering & Version Control
+[![Tools](https://skillicons.dev/icons?i=git,github)](https://skillicons.dev)
+
+Git • GitHub  
+
+Data pipelines in Python  
+Dataset structuring and preprocessing
+
+---
+
+### 📊 Data Visualization & Data Apps
+[![Data Apps](https://skillicons.dev/icons?i=py)](https://skillicons.dev)
+
+Streamlit  
+Plotly  
+Interactive dashboards  
+Data visualization  
+CSV ingestion web apps
 
 ---
 
