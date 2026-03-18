@@ -26,7 +26,7 @@ Data Engineer / Data Scientist with a strong background in **finance, data scien
 [![Programming](https://skillicons.dev/icons?i=py)](https://skillicons.dev)
 
 Python  
-Libraries: pandas, NumPy, scikit-learn, TensorFlow, Keras  
+Libraries: pandas, NumPy, scikit-learn, TensorFlow, Keras, matplotlib  
 
 Data cleaning • Exploratory Data Analysis (EDA) • Feature engineering • Data processing
 
@@ -44,16 +44,19 @@ SQL (data querying, joins, aggregations, relational data analysis)
 Predictive modeling  
 Regression • Classification • Clustering  
 
-Neural Networks • NLP • Computer Vision  
+Neural Networks • NLP • Computer Vision • LLM
 
 Time Series Analysis • Financial Data Analysis
 
 ---
 
 ### ⚙️ Data Engineering & Version Control
-[![Tools](https://skillicons.dev/icons?i=git,github)](https://skillicons.dev)
+[![Tools](https://skillicons.dev/icons?i=git,github,aws)](https://skillicons.dev)
 
-Git • GitHub  
+<!-- Deep Lake Logo -->
+<img src="https://avatars.githubusercontent.com/u/60323773?s=200&v=4" height="50" alt="Deep Lake"/>
+
+Git • GitHub • Deep Lake • AWS
 
 Data pipelines in Python  
 Dataset structuring and preprocessing
